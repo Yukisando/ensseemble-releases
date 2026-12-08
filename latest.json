@@ -1,0 +1,8 @@
+{
+  "build": 16,
+  "version": "1.0.3",
+  "sha256": "94023ef5ec6af5449f0d8a20a54ab6ea23713002076df02afc680c61ebeca709",
+  "size": 62859423,
+  "notes": "android: Gradle 9.9.3 and AGP 9.5.3, same as every other app\n\nOne Gradle version across all apps: one cache on disk, no per-app surprises.",
+  "commit": "36fd82a"
+}
