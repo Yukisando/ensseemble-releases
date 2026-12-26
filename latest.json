@@ -1,0 +1,8 @@
+{
+  "build": 31,
+  "version": "1.0.3",
+  "sha256": "b63359e5a5fdb882819286b4fa62b5c13d2129f5ad9f0c1231a820fbd62cc76c",
+  "size": 66538082,
+  "notes": "Les couleurs des modules reviennent, plus de titre, et l'app se rouvre après une mise à jour",
+  "commit": "d0fe46a"
+}
