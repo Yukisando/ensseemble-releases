@@ -1,0 +1,8 @@
+{
+  "build": 40,
+  "version": "1.0.3",
+  "sha256": "53c7743437af05dfba193548b10a59212be5f983c9ca736f95c5069896f2bc3c",
+  "size": 67116705,
+  "notes": "Parking: save where the car is, walk back to it",
+  "commit": "a92d637"
+}
